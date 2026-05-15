@@ -7,7 +7,7 @@ const Header = () => {
       <div className="px-5 md:px-20 py-5 md:py-6">
         <div className="flex items-center justify-between">
           <Link to="/" className="font-sans text-2xl md:text-3xl font-bold italic">
-            Fatin
+            Syaf
           </Link>
 
           <nav className="hidden md:flex items-center gap-8 uppercase text-sm font-bold">

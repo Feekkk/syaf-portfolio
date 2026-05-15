@@ -10,7 +10,7 @@ const Footer = () => {
       <div className="px-5 md:px-20 py-12 md:py-16">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-x-12 lg:gap-x-16 items-start">
           <div className="md:col-span-1">
-            <div className="font-sans text-3xl md:text-4xl font-bold italic">Fatin</div>
+            <div className="font-sans text-3xl md:text-4xl font-bold italic">Syaf</div>
             <p className="mt-3 text-sm uppercase opacity-70">Actuarial Science Student</p>
           </div>
 
@@ -41,7 +41,7 @@ const Footer = () => {
 
         <div className="mt-12 pt-6 border-t border-foreground/20">
           <p className="text-sm text-center md:text-left uppercase">
-            © 2025 FATIN SYAFIQAH. BUILT WITH CURIOSITY.
+            © 2026 created with 💖 by Feekkk
           </p>
         </div>
       </div>

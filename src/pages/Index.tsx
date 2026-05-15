@@ -8,9 +8,9 @@ import { articles } from "@/data/articles";
 
 const experience = [
   {
-    year: "2023 — Present",
-    role: "B.Sc. Actuarial Science",
-    place: "University",
+    year: "2025 — Present",
+    role: "Actuary Science Student",
+    place: "Universiti Teknologi MARA Shah Alam",
     detail: "Coursework in life contingencies, loss models, financial mathematics, and statistical learning.",
   },
   {
@@ -28,7 +28,7 @@ const experience = [
 ];
 
 const skills = [
-  "R", "Python", "Excel / VBA", "SQL", "Power BI",
+  "R", "Python", "Excel", "SQL", "Power BI",
   "Survival Analysis", "Loss Reserving", "Monte Carlo", "Risk Modeling", "Pricing",
 ];
 
@@ -48,13 +48,13 @@ const Index = () => {
         <section className="px-5 md:px-20 pt-12 md:pt-20 pb-8 md:pb-12">
           <div className="max-w-5xl mx-auto text-center">
             <p className="uppercase text-sm md:text-base font-bold tracking-widest mb-6 opacity-70">
-              Actuarial Science Student · Malaysia
+              Actuarial Science Student · Universiti Teknologi MARA
             </p>
             <h1 className="text-6xl md:text-[160px] font-extrabold uppercase text-center mb-10 max-[700px]:mb-[30px] leading-[0.72] tracking-[-3px] max-[700px]:tracking-[-1px]">
-              FATIN
+              SYAF
             </h1>
             <p className="text-lg md:text-xl leading-relaxed text-foreground/80 max-w-3xl mx-auto mb-8">
-              I'm Fatin Syafiqah — an actuarial science student building a versatile
+              Hello I'm Fatin Syafiqah — an actuarial science student building a versatile
               toolkit across pricing, reserving, risk modeling, and data analytics.
               This is where I share the projects, exams, and ideas shaping my path
               into the actuarial profession.
