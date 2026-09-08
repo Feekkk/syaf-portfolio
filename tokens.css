@@ -1,0 +1,66 @@
+:root {
+  --color-paper: oklch(96.4% 0.012 28);
+  --color-paper-2: oklch(93.2% 0.014 28);
+  --color-paper-3: oklch(88% 0.016 28);
+  --color-rule: oklch(16% 0.02 28);
+  --color-rule-2: oklch(72% 0.012 28);
+  --color-neutral: oklch(48% 0.02 28);
+  --color-muted: oklch(34% 0.022 28);
+  --color-ink: oklch(16% 0.022 28);
+  --color-ink-soft: oklch(28% 0.02 28);
+  --color-accent: oklch(52% 0.21 28);
+  --color-accent-ink: oklch(98% 0.01 80);
+  --color-focus: oklch(48% 0.2 28);
+  --color-invert: oklch(18% 0.024 28);
+  --color-invert-ink: oklch(95.5% 0.012 80);
+  --color-error: oklch(50% 0.2 25);
+  --color-success: oklch(42% 0.12 150);
+  --color-disabled: oklch(70% 0.01 28);
+
+  --font-display: "Bricolage Grotesque", "Arial Narrow", sans-serif;
+  --font-body: "IBM Plex Sans", "Helvetica Neue", sans-serif;
+  --font-outlier: "IBM Plex Mono", ui-monospace, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 1rem;
+  --text-md: 1.25rem;
+  --text-lg: 1.5625rem;
+  --text-xl: 1.9531rem;
+  --text-2xl: 2.4414rem;
+  --text-3xl: 3.0518rem;
+  --text-4xl: 3.5rem;
+  --text-display: clamp(2.2rem, 8vw + 0.4rem, 5.5rem);
+  --text-display-s: clamp(2rem, 3.4vw + 0.8rem, 3.25rem);
+
+  --space-3xs: 0.125rem;
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --space-4xl: 9rem;
+  --page-gutter: clamp(1rem, 4vw, 2.5rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 420ms;
+
+  --rule-heavy: 3px;
+  --rule-hair: 1px;
+  --radius-none: 0;
+  --lh-display: 1.04;
+  --lh-body: 1.58;
+  --measure: 62ch;
+  --page-max: 72rem;
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-sticky: 200;
+}

@@ -22,8 +22,9 @@ export default {
         "sm-590": "590px",
       },
       fontFamily: {
-        sans: ["var(--font-heading, Supreme)", "system-ui", "sans-serif"],
-        serif: ["var(--font-body, Lora)", "Georgia", "serif"],
+        sans: ["var(--font-display)", "sans-serif"],
+        serif: ["var(--font-body)", "sans-serif"],
+        mono: ["var(--font-outlier)", "ui-monospace", "monospace"],
       },
       fontSize: {
         xs: ["12px", { lineHeight: "16px" }],
@@ -63,7 +64,7 @@ export default {
           pink: "var(--accent-pink)",
         },
         muted: {
-          DEFAULT: "var(--color-muted)",
+          DEFAULT: "var(--color-muted-fill)",
           foreground: "var(--color-muted-foreground)",
         },
         popover: {
